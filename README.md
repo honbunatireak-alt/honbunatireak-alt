@@ -12,7 +12,7 @@
 
 ## Contact
 <ul>
-  <li>Email: honbunnatireak.personal@gmail.com</li>
+  <li>Email: <a href="mailto:honbunnatireak.personal@gmail.com">honbunnatireak.personal@gmail.com</a></li>
   <li>LinkedIn: www.linkedin.com/in/bunnatireak-hon</li>
 </ul>
 <picture>
