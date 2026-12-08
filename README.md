@@ -15,8 +15,8 @@
   <li>Email: <a href="mailto:honbunnatireak.personal@gmail.com">honbunnatireak.personal@gmail.com</a></li>
   <li>LinkedIn: www.linkedin.com/in/bunnatireak-hon</li>
 </ul>
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/honbunatireak-alt/honbunatireak-alt/snake-output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/honbunatireak-alt/honbunatireak-alt/snake-output/snake.svg" />
   <img alt="Snake animation" src="https://raw.githubusercontent.com/honbunatireak-alt/honbunatireak-alt/snake-output/snake.svg" />
-</picture>
+</picture> -->
